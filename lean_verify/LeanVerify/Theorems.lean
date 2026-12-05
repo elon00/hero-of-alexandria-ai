@@ -1,0 +1,7 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms hero_of_alexandria_ai_curve_price_nonzero
+#print axioms hero_of_alexandria_ai_unauthorized_disburse_rejected
+#print axioms hero_of_alexandria_ai_over_reserve_disburse_rejected
+#print axioms hero_of_alexandria_ai_disburse_conserves_reserve
+end LeanVerify
